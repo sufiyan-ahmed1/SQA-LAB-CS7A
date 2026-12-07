@@ -6,7 +6,6 @@ import time
 driver = webdriver.Chrome()
 
 driver.get("https://practicetestautomation.com/practice-test-login/")
-time.sleep(2)
 
 username1 = driver.find_element(By.ID, "username")
 print("Username field found using ID.")
